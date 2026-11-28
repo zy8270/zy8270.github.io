@@ -76,7 +76,7 @@ export default defineConfig({
             { text: '工程组（多工地）', link: '/wiki/project-groups' },
             { text: '拍照确认与标注', link: '/wiki/annotate' },
             { text: '连拍拼图', link: '/wiki/collage' },
-            { text: '给已有图片加水印', link: '/wiki/batch-watermark' },
+            { text: '给已有图片/视频加水印', link: '/wiki/batch-watermark' },
             { text: '相册', link: '/wiki/gallery' },
           ],
         },

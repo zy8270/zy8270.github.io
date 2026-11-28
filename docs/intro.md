@@ -17,6 +17,7 @@ engCamera 选择第三条路：**水印在本地直接画进像素**。
 - 拍照时，水印渲染器按取景器的最终尺寸排版，把水印画到 JPEG 位图上
 - 录像时，Media3 Transformer 逐帧回调，把水印画到每一帧上
 - 给相册已有图片加水印时，同一套渲染器按图片自身分辨率重绘
+- 给相册已有视频加水印时，Media3 逐帧转码，分辨率 / 帧率 / 时长与原片一致，码率对齐源片、音轨原样拷贝
 
 于是「预览看到什么样，成片就是什么样」成为一条硬约束，而不是一句宣传语。
 
@@ -99,7 +100,7 @@ engCamera 选择第三条路：**水印在本地直接画进像素**。
 | --- | --- |
 | 语言 / UI | Kotlin + Jetpack Compose（Material3） |
 | 相机 | CameraX 1.6.2（多用例常绑 + ViewPort 统一比例 + TextureView 预览） |
-| 视频水印 | Media3 Transformer 1.11.1（录后转码烧入） |
+| 视频水印 | Media3 Transformer 1.11.1（录像后转码烧入；相册视频导入同一条转码链路） |
 | 网页模板 | WebView 离屏渲染（WebView 池并行 + LRU 缓存 + 磁盘缩略图） |
 | 液态玻璃 | [AndroidLiquidGlassView](https://github.com/QmDeve/AndroidLiquidGlassView)（AGSL 实时折射，MIT）+ 同款着色器 CPU 烧录移植 |
 | 定位 / 天气 | FusedLocationProvider + Geocoder + 在线反查 + Open-Meteo |
