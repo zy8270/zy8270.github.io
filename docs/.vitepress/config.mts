@@ -67,6 +67,7 @@ export default defineConfig({
             { text: '模板导入与导出', link: '/wiki/template-transfer' },
             { text: '液态玻璃', link: '/wiki/liquid-glass' },
             { text: '水印位置与重力', link: '/wiki/position' },
+            { text: '图片水印', link: '/wiki/image-watermark' },
             { text: '防伪码与品牌角标', link: '/wiki/anticounterfeit' },
           ],
         },
