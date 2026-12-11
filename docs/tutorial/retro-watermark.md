@@ -3,7 +3,7 @@
 相册里那些"拍完就忘"的现场照片和录像，可以补上水印。
 
 <div class="shot-wide">
-  <img src="/shots/batch-annotate.webp" alt="批量加水印的处理界面" />
+  <img src="/shots/addwatermark.webp" alt="批量加水印的处理界面" />
 </div>
 
 ## 什么时候用得上
@@ -26,7 +26,7 @@
 点中间大 `+` → 手机相册弹出来 → 点选（照片和视频都能选，最多 30 个）→ 点「添加」。
 
 <div class="shot-wide">
-  <img src="/shots/batch-picker.webp" alt="系统选图界面" />
+  <img src="/shots/batch-picker-plain.webp" alt="系统选图界面" />
 </div>
 
 ### 3. 一张一张处理

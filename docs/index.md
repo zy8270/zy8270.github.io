@@ -48,11 +48,11 @@ features:
 
 <div class="shot-grid">
   <figure>
-    <img src="/shots/home.webp" alt="主界面" />
+    <img src="/shots/home-plain.webp" alt="主界面" />
     <figcaption>打开就是相机，水印已经在画面上了</figcaption>
   </figure>
   <figure>
-    <img src="/shots/editor.webp" alt="水印编辑器" />
+    <img src="/shots/editor-plain.webp" alt="水印编辑器" />
     <figcaption>点水印就能改内容</figcaption>
   </figure>
   <figure>

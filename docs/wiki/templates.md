@@ -119,7 +119,7 @@
 ## 模板参数在哪调
 
 <div class="shot-wide">
-  <img src="/shots/editor.webp" alt="编辑器里的模板选项" />
+  <img src="/shots/editor-plain.webp" alt="编辑器里的模板选项" />
 </div>
 
 编辑器里那一行「模板选项 · 模板名」，点开就是这个模板能调的参数。不同模板能调的东西不一样：
@@ -137,7 +137,7 @@
 ## 把模板发给同事
 
 <div class="shot-wide">
-  <img src="/shots/templates.webp" alt="导入导出按钮在右上角" />
+  <img src="/shots/templates-plain.webp" alt="导入导出按钮在右上角" />
 </div>
 
 1. 同事在自己手机上：编辑器 → 点预览 → **导出** → 复制那段文字发给你

@@ -7,7 +7,7 @@
 没有账号、没有广告、不上传照片，所有东西都在你自己手机里。代码开源。
 
 <div class="shot-wide">
-  <img src="/shots/home.webp" alt="打开就是相机，水印已经在画面左下角" />
+  <img src="/shots/home-plain.webp" alt="打开就是相机，水印已经在画面左下角" />
 </div>
 
 ## 水印是画进照片里的
@@ -66,7 +66,7 @@
 一次走访拍好几张，按模板拼成一张记录页，直接发客户。
 
 <div class="shot-wide">
-  <img src="/shots/collage-mode.webp" alt="连拍拼图模式" />
+  <img src="/shots/collage-mode-plain.webp" alt="连拍拼图模式" />
 </div>
 
 ### 七、旧照片也能补
@@ -74,7 +74,7 @@
 相册里的老照片、老录像，可以批量补上水印。视频会保持原来的清晰度和声音。
 
 <div class="shot-wide">
-  <img src="/shots/batch-annotate.webp" alt="给已有照片补水印" />
+  <img src="/shots/addwatermark.webp" alt="给已有照片补水印" />
 </div>
 
 ### 八、防伪码和品牌角标

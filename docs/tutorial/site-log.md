@@ -13,7 +13,7 @@
 **一个项目建一个工程。**
 
 <div class="shot-wide">
-  <img src="/shots/projects.webp" alt="工程组面板" />
+  <img src="/shots/projects-plain.webp" alt="工程组面板" />
 </div>
 
 1. 先在「默认工程」里把水印调好：选个模板、改工程名、定好颜色位置

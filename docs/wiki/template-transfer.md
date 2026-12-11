@@ -3,7 +3,7 @@
 模板选择器顶部的 **导入 / 导出** 用来在两台设备之间搬水印配置，或者自己改网页模板。
 
 <div class="shot-wide">
-  <img src="/shots/templates.webp" alt="模板选择器" />
+  <img src="/shots/templates-plain.webp" alt="模板选择器" />
 </div>
 
 ## 导出

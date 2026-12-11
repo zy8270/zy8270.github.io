@@ -25,7 +25,7 @@
 右上角徽标始终显示当前倍数，如 `1.0×`、`2.5×`。
 
 <div class="shot-wide">
-  <img src="/shots/home-top.webp" alt="变焦倍数在取景框右上角" />
+  <img src="/shots/home-top-plain.webp" alt="变焦倍数在取景框右上角" />
 </div>
 
 ### 倍率会跨页面保持

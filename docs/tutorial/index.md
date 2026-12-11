@@ -7,7 +7,7 @@
 打开应用直接就是相机。**画面左下角那块字就是水印**——工程名称、时间、位置、天气、备注都在里面。
 
 <div class="shot-wide">
-  <img src="/shots/home.webp" alt="打开就是相机，左下角那块就是水印" />
+  <img src="/shots/home-plain.webp" alt="打开就是相机，左下角那块就是水印" />
 </div>
 
 **这块字看到什么样，拍出来就是什么样。** 不用后期加。
@@ -17,7 +17,7 @@
 **点那块水印**，进编辑器：
 
 <div class="shot-wide">
-  <img src="/shots/editor.webp" alt="点第一行改工程名称" />
+  <img src="/shots/editor-plain.webp" alt="点第一行改工程名称" />
 </div>
 
 1. 点**第一行**（写着「工程名称」那行）
@@ -33,7 +33,7 @@
 按最下面中间那个**大圆**。
 
 <div class="shot-wide">
-  <img src="/shots/confirm-bar.webp" alt="拍完会进这个页面" />
+  <img src="/shots/confirm-plain.webp" alt="拍完会进这个页面" />
 </div>
 
 会先进一个确认页给你看。满意就点**中间那个蓝色大按钮**保存。
@@ -51,7 +51,7 @@ engCamera_一号楼主体结构_20261210_162640.jpg
 想看刚拍的？点相机页**左下角那张小图**：
 
 <div class="shot-wide">
-  <img src="/shots/gallery.webp" alt="点左下角小图进相册" />
+  <img src="/shots/gallery-plain.webp" alt="点左下角小图进相册" />
 </div>
 
 ## 第 5 步：常用的事怎么做
@@ -72,7 +72,7 @@ engCamera_一号楼主体结构_20261210_162640.jpg
 点右上角**齿轮**：
 
 <div class="shot-wide">
-  <img src="/shots/settings.webp" alt="设置面板" />
+  <img src="/shots/settings-plain.webp" alt="设置面板" />
 </div>
 
 1. **同时保存原片**（默认关）：需要一张没水印的备份就打开

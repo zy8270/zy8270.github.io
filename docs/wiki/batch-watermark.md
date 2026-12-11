@@ -7,13 +7,13 @@
 相机页底栏，**从左数第二个图标**（喷水那个）：
 
 <div class="shot-wide">
-  <img src="/shots/home-bar.webp" alt="底栏第二个就是加图水印" />
+  <img src="/shots/home-bar-plain.webp" alt="底栏第二个就是加图水印" />
 </div>
 
 进来后是空的：
 
 <div class="shot-wide">
-  <img src="/shots/batch-empty.webp" alt="添加水印空态，中间有个大加号" />
+  <img src="/shots/batch-empty-plain.webp" alt="添加水印空态，中间有个大加号" />
 </div>
 
 ## 第二步：挑照片或视频

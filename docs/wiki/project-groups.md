@@ -10,7 +10,7 @@
 2. **编辑器右下角**的「工程组」按钮
 
 <div class="shot-wide">
-  <img src="/shots/home-bar.webp" alt="底栏最左是工程组入口" />
+  <img src="/shots/home-bar-plain.webp" alt="底栏最左是工程组入口" />
 </div>
 
 打开后是这样：
@@ -31,7 +31,7 @@
 点「+ 新建」，输入名字，点「创建」。
 
 <div class="shot-wide">
-  <img src="/shots/projects.webp" alt="新建按钮在右上角" />
+  <img src="/shots/projects-plain.webp" alt="新建按钮在右上角" />
 </div>
 
 新工程会**照抄当前工程的全部水印设置**（模板、字段、颜色、位置），然后自动切过去。你只要改改工程名和地址就行。

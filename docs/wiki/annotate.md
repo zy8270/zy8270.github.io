@@ -56,7 +56,7 @@
 工具条右边那个**红点**：
 
 <div class="shot-wide">
-  <img src="/shots/confirm-bar.webp" alt="工具条右边的颜色点" />
+  <img src="/shots/confirm-bar-plain.webp" alt="工具条右边的颜色点" />
 </div>
 
 点它换颜色。有六种预设色，最后那个彩色圆可以自己调任意颜色。
@@ -74,7 +74,7 @@
 设置里把「拍照后确认」关掉，按快门就直接存相册，不进这个页面。
 
 <div class="shot-wide">
-  <img src="/shots/settings.webp" alt="设置里第二项就是拍照后确认" />
+  <img src="/shots/settings-plain.webp" alt="设置里第二项就是拍照后确认" />
 </div>
 
 **但现场留证据的时候建议开着**——拍废了能当场重拍。

@@ -20,7 +20,7 @@
 停止按钮就是快门那个位置：
 
 <div class="shot-wide">
-  <img src="/shots/recording-stop.webp" alt="录像中快门变成停止按钮" />
+  <img src="/shots/recording-stop-plain.webp" alt="录像中快门变成停止按钮" />
 </div>
 
 ## 停止后要等一下

@@ -60,7 +60,7 @@
 
 <div class="shot-pair">
   <figure>
-    <img src="/shots/home.webp" alt="日间" />
+    <img src="/shots/home-plain.webp" alt="日间" />
     <figcaption>日间</figcaption>
   </figure>
   <figure>

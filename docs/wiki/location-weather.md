@@ -47,7 +47,7 @@
 编辑器 → 点「位置」或「天气」字段行 → 编辑对话框：
 
 <div class="shot-wide">
-  <img src="/shots/location-dialog.webp" alt="位置编辑框，右上角刷新定位" />
+  <img src="/shots/location-dialog-plain.webp" alt="位置编辑框，右上角刷新定位" />
 </div>
 
 

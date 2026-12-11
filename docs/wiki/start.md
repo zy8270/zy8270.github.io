@@ -39,7 +39,7 @@
 ## 第一次打开长这样
 
 <div class="shot-wide">
-  <img src="/shots/home.webp" alt="第一次打开看到的相机页" />
+  <img src="/shots/home-plain.webp" alt="第一次打开看到的相机页" />
 </div>
 
 从上往下：
@@ -62,7 +62,7 @@
 4. 点「确定并保存」
 
 <div class="shot-wide">
-  <img src="/shots/editor.webp" alt="编辑器里点第一行改工程名称" />
+  <img src="/shots/editor-plain.webp" alt="编辑器里点第一行改工程名称" />
 </div>
 
 ### 第二件：确认定位对不对
@@ -73,7 +73,7 @@
 - 显示「未获取定位」或地址不对 → 点这一行，点右上角「刷新定位」
 
 <div class="shot-wide">
-  <img src="/shots/location-dialog.webp" alt="位置编辑框，右上角是刷新定位" />
+  <img src="/shots/location-dialog-plain.webp" alt="位置编辑框，右上角是刷新定位" />
 </div>
 
 也可以直接手动填地址（在输入框里打字），填完就固定用你写的这个，不再自动定位。

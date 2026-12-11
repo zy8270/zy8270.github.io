@@ -36,7 +36,7 @@
 - **内容框写了字** → 就固定用你写的（编辑器里会标一个橙色的「自定义」）
 
 <div class="shot-wide">
-  <img src="/shots/editor-field-row.webp" alt="位置这一行标着自定义" />
+  <img src="/shots/editor-field-row-plain.webp" alt="位置这一行标着自定义" />
 </div>
 
 **想恢复自动**：点这一行 → 点「重置」，内容清空就又自动了。
@@ -61,7 +61,7 @@
 ## 时间怎么改格式
 
 <div class="shot-wide">
-  <img src="/shots/time-format.webp" alt="时间格式单选" />
+  <img src="/shots/time-format-plain.webp" alt="时间格式单选" />
 </div>
 
 点「时间」那一行 → 内容框下面「时间格式」→ 选一个。
@@ -76,7 +76,7 @@
 ## 地址怎么调长短
 
 <div class="shot-wide">
-  <img src="/shots/location-dialog.webp" alt="位置编辑框下方的地址层级胶囊" />
+  <img src="/shots/location-dialog-plain.webp" alt="位置编辑框下方的地址层级胶囊" />
 </div>
 
 位置字段的编辑框下面有一排胶囊，把地址拆成 8 层：
@@ -118,7 +118,7 @@
 点编辑器最下面「+ 添加字段」：
 
 <div class="shot-wide">
-  <img src="/shots/editor-add-field.webp" alt="添加字段" />
+  <img src="/shots/editor-add-field-plain.webp" alt="添加字段" />
 </div>
 
 - **标签**：这一行叫什么（不填就叫"备注"）

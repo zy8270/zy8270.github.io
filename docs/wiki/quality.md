@@ -1,7 +1,7 @@
 # 画质与比例
 
 <div class="shot-wide">
-  <img src="/shots/quality.webp" alt="画质菜单" />
+  <img src="/shots/quality-plain.webp" alt="画质菜单" />
 </div>
 
 ## 入口在设置抽屉

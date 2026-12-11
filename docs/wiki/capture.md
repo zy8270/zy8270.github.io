@@ -3,7 +3,7 @@
 ## 拍一张的完整过程
 
 <div class="shot-wide">
-  <img src="/shots/home.webp" alt="相机页，先看水印内容对不对" />
+  <img src="/shots/home-plain.webp" alt="相机页，先看水印内容对不对" />
 </div>
 
 1. **看画面左下那块水印**：时间、地点、备注对不对？不对就点它进编辑器改（见 [水印编辑器](/wiki/editor)）
@@ -30,7 +30,7 @@
 设置 → 「拍照后确认」关掉，按快门就直接存到相册，快很多。
 
 <div class="shot-wide">
-  <img src="/shots/settings.webp" alt="设置里第二项就是拍照后确认" />
+  <img src="/shots/settings-plain.webp" alt="设置里第二项就是拍照后确认" />
 </div>
 
 **但建议现场验收、留证据的时候保持开启**——拍废了能当场重拍，不用回头翻相册删。
@@ -44,7 +44,7 @@
 3. 点「确定」
 
 <div class="shot-wide">
-  <img src="/shots/home-top.webp" alt="启用后顶栏齿轮左边会出现秒表" />
+  <img src="/shots/home-top-plain.webp" alt="启用后顶栏齿轮左边会出现秒表" />
 </div>
 
 启用后，顶栏齿轮左边会多出一个小秒表，点它就能直接改秒数，不用再进设置。

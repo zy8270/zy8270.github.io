@@ -117,7 +117,7 @@
 点底栏「2 加图水印」进入：
 
 <div class="shot-wide">
-  <img src="/shots/batch-empty.webp" alt="添加水印空态" />
+  <img src="/shots/batch-empty-plain.webp" alt="添加水印空态" />
 </div>
 
 中间那个大 `+` 点一下，就从手机相册里挑照片或视频。详见 [给已有图片/视频加水印](/wiki/batch-watermark)。
@@ -164,7 +164,7 @@
 ## 水印编辑器
 
 <div class="shot-wide">
-  <img src="/shots/editor.webp" alt="水印编辑器" />
+  <img src="/shots/editor-plain.webp" alt="水印编辑器" />
 </div>
 
 详见 [水印编辑器](/wiki/editor)。
@@ -172,7 +172,7 @@
 ## 设置面板
 
 <div class="shot-wide">
-  <img src="/shots/settings.webp" alt="设置面板" />
+  <img src="/shots/settings-plain.webp" alt="设置面板" />
 </div>
 
 详见 [设置项说明](/wiki/settings)。
@@ -180,7 +180,7 @@
 ## 工程组面板
 
 <div class="shot-wide">
-  <img src="/shots/projects.webp" alt="工程组面板" />
+  <img src="/shots/projects-plain.webp" alt="工程组面板" />
 </div>
 
 详见 [工程组](/wiki/project-groups)。

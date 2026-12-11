@@ -5,7 +5,7 @@
 编辑器 → 模板选项 → 「水印位置与透明度」：
 
 <div class="shot-wide">
-  <img src="/shots/position-grid.webp" alt="九宫格，蓝色那格是当前位置" />
+  <img src="/shots/position-grid-plain.webp" alt="九宫格，蓝色那格是当前位置" />
 </div>
 
 九个格子：左上 / 上 / 右上 / 左 / 正中 / 右 / 左下 / 下 / 右下。
@@ -38,7 +38,7 @@
 不会。设置里「水印跟随重力」默认是开的，横着拍的时候文字仍然是正立的，不会横过来。
 
 <div class="shot-wide">
-  <img src="/shots/settings-watermark.webp" alt="设置里的水印设置" />
+  <img src="/shots/settings-watermark-plain.webp" alt="设置里的水印设置" />
 </div>
 
 | 开关 | 行为 |

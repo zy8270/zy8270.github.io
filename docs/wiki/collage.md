@@ -7,7 +7,7 @@
 相机页底栏**最右边那个四宫格图标**：
 
 <div class="shot-wide">
-  <img src="/shots/home-bar.webp" alt="底栏最右是连拍拼图" />
+  <img src="/shots/home-bar-plain.webp" alt="底栏最右是连拍拼图" />
 </div>
 
 进来后标题变成「连拍拼图」：
@@ -49,7 +49,7 @@
 点快门上方那个 **⊕**：
 
 <div class="shot-wide">
-  <img src="/shots/collage-picker.webp" alt="从相册挑图加进来" />
+  <img src="/shots/collage-picker-plain.webp" alt="从相册挑图加进来" />
 </div>
 
 可以一次选好几张相册里的照片，和刚拍的混在一起排。

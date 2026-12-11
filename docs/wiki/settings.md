@@ -37,7 +37,7 @@
 **关**：按完快门直接存进相册。
 
 <div class="shot-wide">
-  <img src="/shots/confirm-bar.webp" alt="开的时候拍完会看到这个页面" />
+  <img src="/shots/confirm-bar-plain.webp" alt="开的时候拍完会看到这个页面" />
 </div>
 
 建议现场验收、要留证据的时候保持开启。
@@ -54,7 +54,7 @@
 点开有四项：
 
 <div class="shot-wide">
-  <img src="/shots/settings-lang.webp" alt="界面&语言展开后" />
+  <img src="/shots/settings-lang-plain.webp" alt="界面&语言展开后" />
 </div>
 
 | 项 | 选项 |
@@ -84,7 +84,7 @@
 ## 5 水印设置
 
 <div class="shot-wide">
-  <img src="/shots/settings-watermark.webp" alt="水印设置展开后" />
+  <img src="/shots/settings-watermark-plain.webp" alt="水印设置展开后" />
 </div>
 
 | 项 | 说明 |
@@ -109,7 +109,7 @@
 两个子项，点进去是单选列表：
 
 <div class="shot-wide">
-  <img src="/shots/quality.webp" alt="照片画质选择" />
+  <img src="/shots/quality-plain.webp" alt="照片画质选择" />
 </div>
 
 | 子项 | 说明 |
@@ -128,7 +128,7 @@
 ## 9 存储设置
 
 <div class="shot-wide">
-  <img src="/shots/settings-store.webp" alt="存储设置展开后" />
+  <img src="/shots/settings-store-plain.webp" alt="存储设置展开后" />
 </div>
 
 | 项 | 说明 |

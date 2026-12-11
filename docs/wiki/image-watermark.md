@@ -7,7 +7,7 @@
 水印编辑器 → **添加字段** → 右上角「**添加图片**」→ 从系统相册选一张。
 
 <div class="shot-wide">
-  <img src="/shots/editor-add-field.webp" alt="添加字段弹窗，右上角是添加图片" />
+  <img src="/shots/editor-add-field-plain.webp" alt="添加字段弹窗，右上角是添加图片" />
 </div>
 
 选完字段变成图片形态：上方是图片预览（点图片本身可换图，右上角红 X 删除），下面依次是：

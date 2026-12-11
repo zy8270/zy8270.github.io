@@ -3,7 +3,7 @@
 一个工程 = 一整套水印设置。管三个工地，就建三个工程，切换一下整块水印就换了。
 
 <div class="shot-wide">
-  <img src="/shots/projects.webp" alt="工程组面板" />
+  <img src="/shots/projects-plain.webp" alt="工程组面板" />
 </div>
 
 ## 为什么要这么做
@@ -41,7 +41,7 @@
 ## 现场怎么切
 
 <div class="shot-wide">
-  <img src="/shots/home-bar.webp" alt="底栏最左就是工程组入口" />
+  <img src="/shots/home-bar-plain.webp" alt="底栏最左就是工程组入口" />
 </div>
 
 **底栏最左那个三横线图标 → 点工程名字 → 切完继续拍。**

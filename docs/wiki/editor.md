@@ -80,7 +80,7 @@
 点「时间」那一行，内容框下面有一行「时间格式」：
 
 <div class="shot-wide">
-  <img src="/shots/time-format.webp" alt="时间格式单选列表" />
+  <img src="/shots/time-format-plain.webp" alt="时间格式单选列表" />
 </div>
 
 点哪一条就用哪一条，下面带实时示例。常用的几种：
@@ -157,7 +157,7 @@
 ## 水印放哪儿：九宫格
 
 <div class="shot-wide">
-  <img src="/shots/position-grid.webp" alt="九宫格选位置" />
+  <img src="/shots/position-grid-plain.webp" alt="九宫格选位置" />
 </div>
 
 「模板选项」→「水印位置与透明度」里有个 3×3 的格子，**点哪一格水印就去哪个位置**。
