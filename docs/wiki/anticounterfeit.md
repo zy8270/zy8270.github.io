@@ -12,7 +12,7 @@
 入口都在水印编辑器字段列表里的「**防伪码&品牌**」一行。
 
 <div class="shot-wide">
-  <img src="/shots/anticounterfeit-dialog.webp" alt="防伪码与品牌设置" />
+  <img src="/shots/anticounterfeit.webp" alt="防伪码与品牌设置" />
 </div>
 
 ## 防伪码

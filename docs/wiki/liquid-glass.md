@@ -72,7 +72,7 @@
 编辑器右上角的**眼睛**按钮打开相机实时预览：
 
 <div class="shot-wide">
-  <img src="/shots/editor-eye.webp" alt="编辑器实时相机预览" />
+  <img src="/shots/editor-glass.webp" alt="液态玻璃模板在编辑器里" />
 </div>
 
 调折射参数时开眼睛，效果立刻可见。

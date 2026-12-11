@@ -1,181 +1,146 @@
-# 模板一览
+# 模板一览：水印长什么样
 
-编辑器里点预览区左上角的调色板图标，打开水印模板选择器：
+拍之前先选个顺眼的版式。**点水印 → 编辑器 → 点预览区 → 弹出模板选择器**。
 
 <div class="shot-wide">
-  <img src="/shots/templates-zh.webp" alt="模板选择器" />
+  <img src="/shots/templates.webp" alt="模板选择器，标了导入/导出/卡片" />
 </div>
 
-- **点卡片应用**，立即生效（当前模板右上角有勾选标记）
-- **长按已导入的模板**可删除
-- 顶部三个操作：**导入 / 导出 / 关闭**
+- **1 导入**：把别人分享的模板（一段文字）粘进来
+- **2 导出**：把当前模板复制成一段文字，发给同事
+- **3 卡片**：点一下就换成这个模板，当前用的那张右上角有勾
 
-## 17 款内置模板
+下面一张一张看，都是真实截图。
 
-### 原生模板（Canvas 直绘，零额外开销）
+## 原生模板
 
-| 模板 | 风格 | 适用 |
-| --- | --- | --- |
-| **经典工程蓝** | 蓝标题条 + 半透明正文，记录点圆点 | 最经典、最正式的施工记录 |
-| **液态玻璃** | iOS 液态玻璃卡，边缘折射 + 色散 | 想要高级感、现代感的展示 |
-| **今日·工程** | 蓝色标题条 + 标签两端对齐字段卡 | 项目介绍页、日常施工记录 |
-| **今日·打卡** | 大字时间 + 日期星期 + 地址 + 备注 | 打卡留痕、巡检记录 |
-| **今日·打卡1** | 打卡风格变体，头部卡配色不同 | 打卡留痕（另一套配色） |
-| **今日·打卡2** | 无卡片无徽标，备注独占顶行 + 黄色竖条贯穿时间/地点/经纬度 | 干净的纯数据取证记录 |
-| **马克·工程** | 标题栏 + 标签两端对齐 + 施工单位独立字段 | 需要填写施工单位/监理的项目 |
-| **马克·工程白** | 白底版马克·工程，经纬度可独立成行 | 浅色背景照片 |
-| **马克·打卡** | 大字时间 + 地址 + 日期 + 备注 + 验证行 | 现场打卡、需要"已验证"感的场景 |
-| **巡逻** | 半透明蓝卡 + 黄块「执勤巡逻」+ 大号时间 + 红方块地址行 | 巡逻、执勤、安防巡查留痕 |
-| **极简白影** | 极简白字 + 轻阴影 | 不想遮挡画面 |
-| **边框卡片** | 白色卡片 + 细边框 | 信息密度高但不抢眼 |
-| **单行横排** | 所有字段压成一行 | 信息少、要极简 |
-| **渐变底栏** | 底部渐变条 | 想放在画面底边 |
-| **便签卡** | 便签纸风格 | 巡检、随手记录 |
+三张一排，左右对比着看。
 
-### 网页模板（HTML/CSS 离屏渲染）
-
-| 模板 | 风格 | 适用 |
-| --- | --- | --- |
-| **胶片场记** | 电影场记板（黑白条纹 + 等宽字体） | 有拍摄记录感、电影感 |
-| **杂志卡片** | 深色杂志排版 + 衬线字体 | 需要排版设计感 |
-
-::: tip 网页模板的特点
-网页模板用 WebView 离屏渲染 HTML/CSS，样式自由度高，可以**导出 HTML 后自己改**再导入。代价是渲染比原生慢（有 WebView 池 + 缓存优化），且录像里的水印时间定格在开录时刻。
-:::
-
-## 各模板的可调项
-
-每款模板暴露自己的参数，点编辑器里的「模板选项」展开：
-
-### 经典工程蓝
-
-| 参数 | 说明 |
-| --- | --- |
-| 记录点 | 标题条左侧的黄点开关 |
-| 记录点大小 | 圆点大小 |
-| 记录点左边距 | 圆点距左边的距离 |
-| 光晕大小 | 圆点外围光晕 |
-| 记录点颜色 | 默认琥珀色 |
-| 水印宽度 | 占画面宽度比例 |
-| 标题底色 / 标题文字颜色 | 蓝色标题条 |
-| 正文底色 / 正文文字颜色 | 半透明正文 |
-
-### 液态玻璃
-
-| 参数 | 说明 |
-| --- | --- |
-| 水印宽度 | 占画面宽度比例 |
-| 标题文字颜色 / 正文文字颜色 | 文字颜色 |
-| 记录点（+ 大小 / 左边距 / 光晕 / 颜色） | 同经典模板 |
-| **背景选项** | 圆角（占短边百分比，0~50）/ 折射高度 / 折射偏移 / 着色透明度 / 着色 RGB / 色散 / 模糊半径 |
-| **文字阴影** | 阴影大小 / 扩散 / 透明度 / 垂直偏移 |
-
-### 打卡/工程系列（今日·、马克·）
-
-| 参数 | 说明 |
-| --- | --- |
-| 背景阴影 | 宽 / 高（长短轴倍率）/ 深浅 / 扩散 / 颜色 |
-| 水印宽度 | 占画面宽度比例 |
-| 各色块颜色 | 标题条、备注条、标签色等 |
-
-### 网页模板
-
-| 参数 | 说明 |
-| --- | --- |
-| 网页整体缩放 | 渲染尺寸缩放 |
-| 背景透明度 | 独立于其他模板的透明度键 |
-
-## 模板与工程的关系
-
-- 模板是**工程的一部分**：每个工程记住自己用的模板
-- 切换工程 → 模板跟着切换
-- 换模板不会重置字段值（字段按类型对位保留），新模板独有的字段才用模板默认值
-
-::: tip 字段开关会跟随你
-切换模板时，已有字段的**启用/隐藏状态**跟随你当前的设置，不会被模板覆盖。只有新出现的字段才用模板默认值。
-:::
-
-## 预览示例
-
-<div class="shot-pair">
+<div class="shot-trio">
   <figure>
     <img src="/shots/tpl-classic.webp" alt="经典工程蓝" />
     <figcaption>经典工程蓝</figcaption>
+    <div class="desc">蓝标题条 + 半透明正文，标题条左边一个小黄点。最正式、最像"施工记录"的一款，不知道选哪个就选它。</div>
   </figure>
   <figure>
-    <img src="/shots/home-glass.webp" alt="液态玻璃" />
+    <img src="/shots/tpl-glass.webp" alt="液态玻璃" />
     <figcaption>液态玻璃</figcaption>
+    <div class="desc">像一块真毛玻璃贴在照片上，边缘折射画面、带彩色光边。要"高级感"用这款，需要 Android 13 以上。</div>
   </figure>
-</div>
-
-<div class="shot-pair">
   <figure>
     <img src="/shots/tpl-today.webp" alt="今日·工程" />
-    <figcaption>今日·工程（标签两端对齐）</figcaption>
-  </figure>
-  <figure>
-    <img src="/shots/tpl-clock.webp" alt="今日·打卡" />
-    <figcaption>今日·打卡（大字时间 + 星期）</figcaption>
+    <figcaption>今日·工程</figcaption>
+    <div class="desc">蓝条标题 + 左边标签右边内容的两栏排法，像一张表格。适合做项目介绍页。</div>
   </figure>
 </div>
 
-<div class="shot-pair">
+<div class="shot-trio">
   <figure>
-    <img src="/shots/tpl-mark-clock.webp" alt="马克·打卡" />
-    <figcaption>马克·打卡（含验证行）</figcaption>
+    <img src="/shots/tpl-today1.webp" alt="今日·打卡" />
+    <figcaption>今日·打卡</figcaption>
+    <div class="desc">超大的时间，旁边小字日期和星期，下面是地址。现场打卡最常用的一款。</div>
   </figure>
   <figure>
-    <img src="/shots/home-night.webp" alt="夜间主题" />
-    <figcaption>夜间主题下的水印</figcaption>
+    <img src="/shots/tpl-today2.webp" alt="今日·打卡1" />
+    <figcaption>今日·打卡1</figcaption>
+    <div class="desc">和上一款同一家族，白底 + 橙色「打卡」小标，配深色背景的照片更清楚。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-today3.webp" alt="今日·打卡2" />
+    <figcaption>今日·打卡2</figcaption>
+    <div class="desc">没有卡片也没有徽标，一条黄色竖条串起时间、地点、经纬度。最干净的一款，纯数据取证用。</div>
   </figure>
 </div>
 
-<div class="shot-pair">
+<div class="shot-trio">
+  <figure>
+    <img src="/shots/tpl-mark.webp" alt="马克·工程" />
+    <figcaption>马克·工程</figcaption>
+    <div class="desc">左边「天」「地」「备」单字标签，右边内容对齐，最后留一行施工单位。要填监理/施工单位用这款。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-markwhite.webp" alt="马克·工程白" />
+    <figcaption>马克·工程白</figcaption>
+    <div class="desc">马克·工程的白色版。照片偏暗（地下室、夜间）时白底更好读。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-markclock.webp" alt="马克·打卡" />
+    <figcaption>马克·打卡</figcaption>
+    <div class="desc">大字时间 + 绿色「打卡」标 + 地址 + 已验证行。想要"看起来很正规"的打卡照用这款。</div>
+  </figure>
+</div>
+
+<div class="shot-trio">
   <figure>
     <img src="/shots/tpl-patrol.webp" alt="巡逻" />
-    <figcaption>巡逻（半透明蓝卡 + 黄块 + 大号时间）</figcaption>
+    <figcaption>巡逻</figcaption>
+    <div class="desc">半透明蓝卡，左上黄块写「执勤巡逻」，大号时间，地址前一个红方块。保安、安防巡查专用。</div>
   </figure>
   <figure>
-    <img src="/shots/templates-zh.webp" alt="模板选择器" />
-    <figcaption>模板选择器（17 款）</figcaption>
+    <img src="/shots/tpl-minimal.webp" alt="极简白影" />
+    <figcaption>极简白影</figcaption>
+    <div class="desc">白字 + 一点点阴影，不挡画面。想让人先看照片再看信息的时候用它。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-border.webp" alt="边框卡片" />
+    <figcaption>边框卡片</figcaption>
+    <div class="desc">白色卡片 + 细边框。信息多但不抢眼，适合资料归档。</div>
   </figure>
 </div>
 
-## 英文界面的模板名
-
-模板名会随语言切换：
-
-| 中文 | English |
-| --- | --- |
-| 经典工程蓝 | Classic Blue |
-| 液态玻璃 | Liquid Glass |
-| 今日·工程 | Today Site |
-| 今日·打卡 | Today Clock-in |
-| 今日·打卡1 | Today Clock-in 1 |
-| 今日·打卡2 | Today Clock-in 2 |
-| 马克·工程 | Mark Site |
-| 马克·工程白 | Mark Site White |
-| 马克·打卡 | Mark Clock-in |
-| 巡逻 | Patrol |
-| 极简白影 | Minimal |
-| 边框卡片 | Framed Card |
-| 单行横排 | Single Line |
-| 渐变底栏 | Gradient Bar |
-| 便签卡 | Sticky Note |
-| 胶片场记 | Film Slate |
-| 杂志卡片 | Magazine |
-
-<div class="shot-wide">
-  <img src="/shots/templates-en.webp" alt="英文模板选择器" />
+<div class="shot-trio">
+  <figure>
+    <img src="/shots/tpl-single.webp" alt="单行横排" />
+    <figcaption>单行横排</figcaption>
+    <div class="desc">所有字段压成一行，只有一条半透明黑带。信息少、要求极简的时候用。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-gradient.webp" alt="渐变底栏" />
+    <figcaption>渐变底栏</figcaption>
+    <div class="desc">信息放在画面底边，黑色渐变过渡上去。适合想把水印贴在最下方、不挡主体的情况。</div>
+  </figure>
+  <figure>
+    <img src="/shots/tpl-note.webp" alt="便签卡" />
+    <figcaption>便签卡</figcaption>
+    <div class="desc">白色便签纸造型，左边一条蓝边。巡检、随手记录用，看起来像贴在照片上的一张便条。</div>
+  </figure>
 </div>
 
-## 常见问题
+## 网页模板
 
-**模板里的字段名对不上？**
-模板按**字段类型**对位，不是按标签名。同类型多个字段时按出现次序对位。
+另外还有 2 款用 HTML/CSS 渲染的模板：**胶片场记**（电影场记板风格）、**杂志卡片**（深色杂志排版）。它们比原生模板慢一点，好处是**能导出 HTML 自己改**再导入。
 
-**换了模板，我填的备注没了？**
-字段值会保留（按类型对位）。如果模板没有该类型的字段位，内容仍存在数据里，切回原模板即可看到。
+## 换模板会丢东西吗
 
-**能自己做模板吗？**
-网页模板可以：导出一个网页模板的 HTML，改样式，再导入。原生模板需要改源码，见 [从源码构建](/wiki/build)。
+不会。每款模板自己的参数（颜色、宽度、圆角、阴影）**跟着工程保存**，切走再切回来还是你调过的样子。
+
+但要注意：**字段内容是共享的**。你在「今日·打卡」里把备注改成"三层梁板"，切到「巡逻」也是"三层梁板"——因为它们是同一份水印数据，只是版式不同。
+
+## 模板参数在哪调
+
+<div class="shot-wide">
+  <img src="/shots/editor.webp" alt="编辑器里的模板选项" />
+</div>
+
+编辑器里那一行「模板选项 · 模板名」，点开就是这个模板能调的参数。不同模板能调的东西不一样：
+
+| 想调什么 | 去哪 |
+| --- | --- |
+| 颜色 | 模板选项 → 标题文字颜色 / 正文文字颜色 |
+| 水印多宽 | 模板选项 → 水印位置与透明度 → 水印宽度 |
+| 放在照片哪个角 | 模板选项 → 水印位置与透明度 → 九宫格 |
+| 半透明度 | 模板选项 → 水印位置与透明度 → 整体透明度 |
+| 阴影 | 模板选项 → 背景阴影 |
+
+详见 [水印编辑器](/wiki/editor)。
+
+## 把模板发给同事
+
+<div class="shot-wide">
+  <img src="/shots/templates.webp" alt="导入导出按钮在右上角" />
+</div>
+
+1. 同事在自己手机上：编辑器 → 点预览 → **导出** → 复制那段文字发给你
+2. 你：编辑器 → 点预览 → **导入** → 粘贴 → 确认
+
+导出的内容包括字段值、样式、位置，但不含照片。详见 [模板导入与导出](/wiki/template-transfer)。

@@ -46,6 +46,11 @@
 
 编辑器 → 点「位置」或「天气」字段行 → 编辑对话框：
 
+<div class="shot-wide">
+  <img src="/shots/location-dialog.webp" alt="位置编辑框，右上角刷新定位" />
+</div>
+
+
 | 按钮 | 作用 |
 | --- | --- |
 | **刷新定位** | 强制重新取一次定位 |

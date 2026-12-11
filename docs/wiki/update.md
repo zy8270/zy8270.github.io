@@ -21,7 +21,7 @@ APK 文件名带 versionCode：`engCamera-v0.6.48-313.apk`。
 2. 点击直接打开 GitHub Release 页面
 
 <div class="shot-wide">
-  <img src="/shots/settings-zh.webp" alt="设置底部更新提示" />
+  <img src="/shots/settings.webp" alt="设置底部更新提示" />
 </div>
 
 ::: tip 检查更新的网络

@@ -73,6 +73,10 @@
 
 .shot-grid img {
   width: 100%;
+  /* 四张截图高度不同会参差不齐，统一按容器宽度裁成同高 */
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
   border-radius: 14px;
   border: 1px solid var(--vp-c-divider);
   background: var(--vp-c-bg-soft);
@@ -122,8 +126,15 @@
 }
 
 .shot-wide img {
-  max-width: 340px;
+  max-width: 360px;
   width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--vp-c-divider);
+}
+
+/* 大图（模板一览这类需要看清细节的） */
+.shot-wide img.shot-lg {
+  max-width: 460px;
 }
 
 /* ---------- 功能卡片 ---------- */
@@ -191,4 +202,40 @@
 
 .VPFooter {
   border-top: 1px solid var(--vp-c-divider);
+}
+
+/* ---------- 模板一览：成对/三张并排 ---------- */
+
+.shot-trio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin: 22px 0;
+}
+
+.shot-trio figure {
+  margin: 0;
+  text-align: center;
+}
+
+.shot-trio img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+}
+
+.shot-trio figcaption {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+
+.shot-trio .desc {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--vp-c-text-3);
+  text-align: left;
 }
