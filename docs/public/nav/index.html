@@ -134,6 +134,7 @@
     nav a:active { background: var(--active) }
     @media (hover:hover) { nav a:hover { background: var(--active) } }
     nav svg { width: 36px; height: 36px; flex-shrink: 0; border-radius: 11px }
+    nav small { font-size: .81rem; font-weight: 400; color: var(--muted) }
     .note { margin: 14px 2px 0 }
     #error { padding: 24px; border-radius: 18px; margin-top: 18px; background: var(--panel) }
     #error p { margin-top: 10px }
@@ -197,6 +198,7 @@
             <circle cx="18" cy="14" r="4" fill="#fff"/>
           </svg>
           百度地图
+          <small>再点「到这去」</small>
         </a>
         <a id="tencent" rel="noreferrer">
           <svg viewBox="0 0 36 36" aria-hidden="true">
@@ -238,9 +240,9 @@
       el('lat').textContent = lat
       el('lng').textContent = lng
       el('amap').href = 'https://uri.amap.com/navigation?to=' + lng + ',' + lat + '&mode=car&callnative=1'
-      // 百度未传 region 时可能丢弃目的地，直接返回地图首页。
-      el('baidu').href = 'https://api.map.baidu.com/direction?origin=' + encodeURIComponent('我的位置') +
-        '&destination=' + coords + '&mode=driving&region=' + encodeURIComponent('全国') +
+      // 百度路线接口会把文字起点当作地名。只标注终点，由百度在「到这去」时定位。
+      el('baidu').href = 'https://api.map.baidu.com/marker?location=' + coords +
+        '&title=' + encodeURIComponent('照片位置') + '&content=' + coords +
         '&coord_type=gcj02&output=html&src=webapp.vgcad.engCamera'
       el('tencent').href = 'https://apis.map.qq.com/uri/v1/routeplan?type=drive&to=engCamera&tocoord=' +
         coords + '&referer=engCamera'
