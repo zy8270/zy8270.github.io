@@ -18,7 +18,7 @@ APK 由本站直接提供（Cloudflare 镜像）或从 [GitHub Releases](https:/
 
 ## 猫头枪扫码插件 {#catscan}
 
-只有需要在取景框扫码时才需安装猫头枪。工程水印相机 0.6.64 支持猫头枪 **4.3.6** 起提供的离线扫码接口，需 Android 8.0 或以上。已装兼容版可直接[打开扫码开关](/wiki/qr-scanner)。
+拍照生成[导航二维码](/wiki/fields#navigation-qr)无需插件。要在取景框里识别条码，才需安装猫头枪。取景框扫码需要 Android 8.0 或以上、工程水印相机 0.6.64 或以上，以及猫头枪 **4.3.6** 或更高兼容版本。已装兼容版可直接[打开扫码开关](/wiki/qr-scanner)。
 
 前往 [猫头枪正式版本下载页](https://github.com/diulilaomu/CatScan/releases/latest)，在 Assets 中选一个 APK 即可。
 
