@@ -47,8 +47,8 @@ keyPassword=<your-password>
 # 输出：app/build/outputs/apk/release/app-release.apk
 ```
 
-::: warning 签名必须用 release
-真机安装必须用 `assembleRelease`。debug 包在某些设备上装不上（签名校验不通过）。
+::: warning 覆盖安装与扫码签名
+调试包可用于开发，但无法覆盖使用其他证书签名的已安装版本。工程水印相机和猫头枪各自保留原有的签名。两端核验对方的包名、UID 和签名证书，普通自签名构建不能直接与另一款正式版联动。
 :::
 
 ## 验证产物
@@ -84,7 +84,9 @@ app/src/main/java/com/engcamera/
 ├── location/                定位与天气
 ├── projectgroup/            工程组
 ├── i18n/                    中英词典
-├── scan/                    二维码识别
+├── scan/                    取景画面采样及识别结果处理
+├── plugin/                  猫头枪下载、安装校验与开关
+├── qrprotocol/              相机和猫头枪之间的本地通信协议
 ├── sensor/                  重力传感器
 ├── ui/                      主题、图案背景、图标
 ├── update/                  更新检查
@@ -129,4 +131,4 @@ app/src/main/java/com/engcamera/
 Android Studio → SDK Manager 安装 API 36 与对应 Build-Tools。
 
 **构建成功但装不上？**
-用 release 签名包，或先卸载旧版（签名不一致时 Android 会拒绝覆盖）。
+请核对包名和签名。保留已有工程和采集数据，使用与已安装版本签名一致的安装包进行升级。

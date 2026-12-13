@@ -56,6 +56,7 @@ export default defineConfig({
             { text: '录像', link: '/wiki/video' },
             { text: '对焦、变焦与镜头', link: '/wiki/focus-zoom' },
             { text: '画质与比例', link: '/wiki/quality' },
+            { text: '取景框扫码', link: '/wiki/qr-scanner' },
           ],
         },
         {

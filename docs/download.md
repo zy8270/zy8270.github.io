@@ -16,6 +16,19 @@
 APK 由本站直接提供（Cloudflare 镜像）或从 [GitHub Releases](https://github.com/zy8270/engCamera/releases) 下载，非 Google Play 分发，安装时系统会提示"未知来源应用"——这是侧载的正常提示，允许安装即可。
 :::
 
+## 猫头枪扫码插件 {#catscan}
+
+只有需要在取景框扫码时才需安装猫头枪。工程水印相机 0.6.64 支持猫头枪 **4.3.6** 起提供的离线扫码接口，需 Android 8.0 或以上。已装兼容版可直接[打开扫码开关](/wiki/qr-scanner)。
+
+前往 [猫头枪正式版本下载页](https://github.com/diulilaomu/CatScan/releases/latest)，在 Assets 中选一个 APK 即可。
+
+| 安装包 | 适用设备 |
+| --- | --- |
+| `app-arm64-v8a-release.apk` | 大多数近年的安卓手机，文件较小 |
+| `app-universal-release.apk` | 不确定处理器架构时选用，包含多种架构 |
+
+如果已有猫头枪，请直接更新以保留采集记录。若最新版低于 4.3.6，请等待兼容版上线。
+
 ## 安装步骤
 
 1. 用手机浏览器打开本页，点击上方下载按钮（或从电脑下载后传到手机）

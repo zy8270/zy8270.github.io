@@ -158,6 +158,10 @@
 
 详见 [防伪码与品牌角标](/wiki/anticounterfeit)。
 
+## 图片字段的位置和大小
+
+点图片字段，展开「位置与大小」选择九宫格。这里的右上角是整张照片的右上角。详见[图片水印](/wiki/image-watermark)。
+
 ## 水印放哪儿：九宫格
 
 <div class="shot-wide">
