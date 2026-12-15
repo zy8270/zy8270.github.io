@@ -14,7 +14,7 @@ hero:
       link: /download
     - theme: alt
       text: 五分钟上手
-      link: /tutorial
+      link: /tutorial/
     - theme: alt
       text: 说明书
       link: /wiki/start
@@ -39,8 +39,10 @@ features:
     title: 拍完能画圈标注
     details: 拍完先给你看，能画箭头、方框、涂画笔、写字，确认没问题再存。
   - icon: 🧩
-    title: 一次拍多张拼成一张
-    details: 走访一趟拍六张，自动拼成一页记录表，直接发给客户。
+    title: 拼好一页，实拍原图也能留
+    details: 现场照片和相册图片可以混排。先预览成片，再决定是否另存实拍原图。
+    link: /wiki/collage
+    linkText: 查看拼图图解
   - icon: 🛡️
     title: 防伪码和品牌角标
     details: 照片右下角可以加 14 位防伪码，用来验证照片有没有被改过；角标可以换成你自己的名字或图片。
@@ -64,6 +66,23 @@ features:
     <figcaption>旧照片也能补上水印</figcaption>
   </figure>
 </div>
+
+## 一页巡检记录，两张现场原图
+
+在「连拍拼图」中拍两张现场照片，再从相册补两张旧图。选 2 列，打开「保留拍照原图」，生成后就有一页记录和两张无水印原图。旧图不会重复保存。
+
+<div class="shot-pair" style="max-width:720px;margin-inline:auto">
+  <figure>
+    <a href="/wiki/collage#templates"><img src="/shots/collage-template.webp" alt="两列拼图设置与保留拍照原图开关" width="780" height="1350" loading="lazy" /></a>
+    <figcaption>选模板和列数，核对另存张数</figcaption>
+  </figure>
+  <figure>
+    <a href="/wiki/collage#review"><img src="/shots/collage-preview.webp" alt="一号楼巡检记录的成片预览" width="780" height="1350" loading="lazy" /></a>
+    <figcaption>保存前检查成片和水印</figcaption>
+  </figure>
+</div>
+
+[查看完整拼图图解](/wiki/collage) · [下载安卓版](/download)
 
 ## 这个应用解决什么问题
 
@@ -92,7 +111,7 @@ features:
 | 定位和天气 | 自动定位自动查天气，不准可以手动填 |
 | [导航二维码](/wiki/fields#navigation-qr) | 把目的地印在照片上，收图的人用微信扫码，选地图就能前往 |
 | 拍完标注 | 箭头、方框、画笔、文字，能一笔一笔撤 |
-| 连拍拼图 | 多张拼成一张记录页，还能从相册加图 |
+| [连拍拼图](/wiki/collage) | 六种模板、1–4 列，实拍与相册混排，可另存实拍原图 |
 | 防伪码 | 14 位内容指纹，验证照片有没有被改 |
 | 品牌角标 | 右下角品牌标识，可换文字或图片 |
 | 地址分级 | 地址拆成 8 层，想显示哪层显示哪层 |

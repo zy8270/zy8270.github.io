@@ -66,10 +66,10 @@
 
 ### 六、连拍拼图
 
-一次走访拍好几张，按模板拼成一张记录页，直接发客户。
+选模板、列数和标题时就能看到排版。点左下角缩略图看整页，在「排序与删除」里长按换位。需要留底时打开「保留拍照原图」，从相册加进来的图片不会重复保存。[看操作图解](/wiki/collage)
 
 <div class="shot-wide">
-  <img src="/shots/collage-mode-plain.webp" alt="连拍拼图模式" />
+  <img src="/shots/collage-preview.webp" alt="两列排版的一号楼巡检记录" width="780" height="1350" loading="lazy" />
 </div>
 
 ### 七、旧照片也能补

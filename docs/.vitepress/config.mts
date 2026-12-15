@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: '工程水印相机',
   description:
-    'engCamera · 工程水印相机：拍照录像前实时预览水印，成片直接烧录；15 款内置模板、液态玻璃、工程组一键切换。开源、无广告、无登录。',
+    'engCamera 工程水印相机支持 17 款水印模板、工程组切换和连拍拼图。保存前可预览整页，也能保留无水印的实拍原图。开源、无广告、无需登录。',
   base: '/',
   head: [
     ['link', { rel: 'icon', href: '/icon.png' }],
@@ -18,7 +18,7 @@ export default defineConfig({
         content: '拍照录像前实时预览水印，成片直接烧录。开源工程水印相机，安卓 7.0+。',
       },
     ],
-    ['meta', { property: 'og:image', content: '/shots/home.png' }],
+    ['meta', { property: 'og:image', content: '/shots/home-plain.webp' }],
   ],
   themeConfig: {
     logo: '/icon.png',
@@ -27,7 +27,7 @@ export default defineConfig({
     nav: [
       { text: '介绍', link: '/intro', activeMatch: '/intro' },
       { text: '下载', link: '/download', activeMatch: '/download' },
-      { text: '教程', link: '/tutorial', activeMatch: '/tutorial' },
+      { text: '教程', link: '/tutorial/', activeMatch: '/tutorial' },
       {
         text: '说明书',
         link: '/wiki/start',
@@ -105,7 +105,7 @@ export default defineConfig({
         {
           text: '教程',
           items: [
-            { text: '五分钟上手', link: '/tutorial' },
+            { text: '五分钟上手', link: '/tutorial/' },
             { text: '工地说实话：从开工到竣工留痕', link: '/tutorial/site-log' },
             { text: '多工地：工程组切换', link: '/tutorial/multi-site' },
             { text: '补拍：给旧照片加水印', link: '/tutorial/retro-watermark' },

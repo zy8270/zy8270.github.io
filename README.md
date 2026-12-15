@@ -2,7 +2,7 @@
 
 [engCamera](https://github.com/zy8270/engCamera)（工程水印相机）的官网与使用说明书，基于 [VitePress](https://vitepress.dev) 构建，托管于 GitHub Pages。
 
-- 线上地址：<https://zy8270.github.io>
+- 线上地址 [engcamera.vgcad.com](https://engcamera.vgcad.com)
 - 应用仓库：<https://github.com/zy8270/engCamera>
 
 ## 本地开发
@@ -34,7 +34,7 @@ docs/
 
 ## 版本号与下载链接是自动的
 
-**发版后不需要改任何文档。** 链路是三级兜底：
+下载信息会自动更新。操作流程或界面变化时，需要同步维护说明书、版本历史和截图。下载页依次使用以下三种数据来源。
 
 1. **构建期快照** —— `scripts/fetch-release.mjs` 在 `npm run build` 前抓取 engCamera 最新 Release，写入
    `docs/.vitepress/release.generated.json`。下载页用 `<ReleaseTable />` 与 `<DownloadButton />` 渲染它，
@@ -50,7 +50,7 @@ docs/
 
 ## 内容维护
 
-- 界面截图：`docs/public/shots/*.webp`，取自 Android 模拟器（Pixel 10 Pro / Android 16）
+- 界面截图位于 `docs/public/shots/`。拼图图解使用 Android 原生界面测试截图和演示照片。更新时一并核对 `docs/wiki/collage.md`、首页、简介和常见问题。
 - 新增 wiki 页面后需在 `docs/.vitepress/config.mts` 的 `sidebar` 里登记，否则左侧目录不显示
 
 ## 部署
