@@ -29,7 +29,7 @@ docs/
 ├── download.md          下载
 ├── faq.md               常见问题
 ├── tutorial/            教程
-└── wiki/                使用说明书（26 篇）
+└── wiki/                使用说明书（28 篇）
 ```
 
 ## 版本号与下载链接是自动的
@@ -50,7 +50,7 @@ docs/
 
 ## 内容维护
 
-- 界面截图位于 `docs/public/shots/`。拼图图解使用 Android 原生界面测试截图和演示照片。更新时一并核对 `docs/wiki/collage.md`、首页、简介和常见问题。
+- 界面截图位于 `docs/public/shots/`。相册、模板选项、地点、字段和拼图图解使用 Android 界面测试截图和演示照片。更新时一并核对 `docs/wiki/gallery.md`、`docs/wiki/position.md`、`docs/wiki/editor.md`、`docs/wiki/fields.md`、`docs/wiki/collage.md`、首页和下载页。
 - 新增 wiki 页面后需在 `docs/.vitepress/config.mts` 的 `sidebar` 里登记，否则左侧目录不显示
 
 ## 部署

@@ -75,7 +75,7 @@
 - 显示「未获取定位」或地址不对 → 点这一行，点右上角「刷新定位」
 
 <div class="shot-wide">
-  <img src="/shots/location-dialog-plain.webp" alt="位置编辑框，右上角是刷新定位" />
+  <img src="/shots/location-dialog-plain.webp" alt="编辑地点面板中的拍摄位置、地址层级和经纬度格式" />
 </div>
 
 只需要显示地址时，也可以直接手填。要让同事扫码去现场，请用自动定位或搜索并选中地点，再打开「位置」下方的[导航二维码](/wiki/fields#navigation-qr)。

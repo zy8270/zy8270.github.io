@@ -21,8 +21,15 @@ hero:
 
 features:
   - icon: 🏗️
-    title: 看到什么，拍出来就是什么
-    details: 水印直接画进照片和视频里，不是另存一个文件，也不靠什么"照片信息"。发给谁、用什么软件打开，都看得见。
+    title: 水印可以放在照片下方
+    details: 拍铭牌和仪表时，把文字、二维码和角标放到照片下方。画面完整保留，底色可以单独设置。
+    link: /wiki/position#below
+    linkText: 设置不遮挡水印
+  - icon: 🗃️
+    title: 按工程和日期整理相册
+    details: 筛出一个工地的照片，整天选取或长按滑选。直接分享、拼图，或分文件夹导出。
+    link: /wiki/gallery
+    linkText: 查看相册用法
   - icon: 🪟
     title: 液态玻璃效果
     details: 像一块真的毛玻璃贴在照片上，边缘会折射后面的画面。需要安卓 13 以上，老系统自动换成普通半透明。
@@ -55,7 +62,7 @@ features:
   </figure>
   <figure>
     <img src="/shots/editor-plain.webp" alt="水印编辑器" />
-    <figcaption>点水印就能改内容</figcaption>
+    <figcaption>点水印改内容，点工程名切换工程</figcaption>
   </figure>
   <figure>
     <img src="/shots/annotate.webp" alt="拍照确认标注" />
@@ -66,6 +73,27 @@ features:
     <figcaption>旧照片也能补上水印</figcaption>
   </figure>
 </div>
+
+## 拍清铭牌，交接时按工地分好照片
+
+拍照前，打开「模板选项」→「水印位置」，点九宫格下方的「不遮挡水印」。收工后，点左下角缩略图，选工程组，再点日期右侧的圆圈。用「更多」→「按工程和日期导出」把照片分文件夹复制出来。
+
+<div class="shot-trio" style="max-width:860px;margin-inline:auto">
+  <figure>
+    <img src="/shots/position-footer.webp" alt="水印位置中的不遮挡水印" loading="lazy" />
+    <figcaption>在照片下方放水印</figcaption>
+  </figure>
+  <figure>
+    <img src="/shots/footer-example.webp" alt="示例成片下方包含工程信息、导航码和右下角标" loading="lazy" />
+    <figcaption>原画面和水印分开</figcaption>
+  </figure>
+  <figure>
+    <img src="/shots/gallery-batch.webp" alt="相册按日期分组，已选七项" loading="lazy" />
+    <figcaption>按工程和日期整理</figcaption>
+  </figure>
+</div>
+
+[照片底栏和配色](/wiki/position#below) · [相册多选与导出](/wiki/gallery#export) · [经纬度格式](/wiki/fields#coordinates)
 
 ## 一页巡检记录，两张现场原图
 
@@ -114,7 +142,7 @@ features:
 | [连拍拼图](/wiki/collage) | 六种模板、1–4 列，实拍与相册混排，可另存实拍原图 |
 | 防伪码 | 14 位内容指纹，验证照片有没有被改 |
 | 品牌角标 | 右下角品牌标识，可换文字或图片 |
-| 地址分级 | 地址拆成 8 层，想显示哪层显示哪层 |
+| 地址分级 | 地址层级可排序，坐标另起一行，支持四种格式 |
 | 批量加水印 | 一次最多 30 个照片或视频，视频保画质 |
 | 中英双语 | 界面和模板文字都能切 |
 | 日夜主题 | 跟随系统或手动切 |

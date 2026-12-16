@@ -2,7 +2,7 @@
 
 ## 版本号规则
 
-以 `engCamera-v0.6.68-365.apk` 为例，0.6.68 是版本名，365 是用于判断升级顺序的版本码。已安装 v0.6.67（363）或 v0.6.68-test（364）时，可直接覆盖安装本版。
+安装包 `engCamera-v0.6.69-371.apk` 中，0.6.69 是版本名，371 是判断升级顺序的版本码。已装 v0.6.68（365）或 v0.6.69 测试版（366–370）可直接覆盖安装。
 
 最新版本以 [下载页](/download) 为准——那里的版本号与链接由站点自动从 GitHub Releases 读取，不需要手工维护。
 
@@ -16,7 +16,7 @@
 2. 点击直接打开 GitHub Release 页面
 
 <div class="shot-wide">
-  <img src="/shots/settings-plain.webp" alt="设置底部更新提示" />
+  <img src="/shots/settings-plain.webp" alt="设置底部显示版本信息" />
 </div>
 
 ::: tip 检查更新的网络
@@ -58,6 +58,7 @@ Android 不允许降级安装。降级需要：
 
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
+| [v0.6.69（371）](https://github.com/zy8270/engCamera/releases/tag/v0.6.69) | 2026-12-17 | [相册](/wiki/gallery)支持工程筛选、大图、多选和分目录导出。新增[不遮挡水印](/wiki/position#below)和独立底色。[经纬度](/wiki/fields#coordinates)另起一行，可改格式。优化字段和滑杆，恢复编辑器工程组按钮，修复 16:9 取景裁剪。 |
 | [v0.6.68（365）](https://github.com/zy8270/engCamera/releases/tag/v0.6.68) | 2026-12-15 | [拼图模板设置](/wiki/collage#templates)可直接预览和放大。新增「排序与删除」和[保留拍照原图](/wiki/collage#originals)，相册图片不重复保存。 |
 | [v0.6.67（363）](https://github.com/zy8270/engCamera/releases/tag/v0.6.67) | 2026-12-15 | [长按拖动水印模板](/wiki/templates#order)，在[拍照确认页切换工程](/wiki/annotate#project)时同步替换水印并保留标注。 |
 | [v0.6.66（361）](https://github.com/zy8270/engCamera/releases/tag/v0.6.66) | 2026-12-14 | 今日、马克、巡逻系列共 8 款模板采用[内置字体](/wiki/templates#fonts)，减少不同设备间的字重差异。 |
