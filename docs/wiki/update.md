@@ -4,6 +4,8 @@
 
 安装包 `engCamera-v0.6.71-373.apk` 中，0.6.71 是版本名，373 是判断升级顺序的版本码。已装 v0.6.70（372）可直接覆盖安装。
 
+**v0.6.71 同版本修复**　修正水印与扫码坐标不一致的问题。如果已经安装过 v0.6.71，请重新下载安装包覆盖安装。版本号不变，应用内不会出现新版提示。修复包的 SHA-256 以 `70d87ff9ea36` 开头。
+
 最新版本以 [下载页](/download) 为准——那里的版本号与链接由站点自动从 GitHub Releases 读取，不需要手工维护。
 
 ## 自动检查更新
@@ -58,7 +60,7 @@ Android 不允许降级安装。降级需要：
 
 | 版本 | 日期 | 主要变化 |
 | --- | --- | --- |
-| [v0.6.71（373）](https://github.com/zy8270/engCamera/releases/tag/v0.6.71) | 2026-12-17 | [导航二维码](/wiki/fields#navigation-qr)优先使用自定义经纬度。上版保存的坐标同样生效，选「跟随地点」可恢复使用已选地点或拍摄位置。 |
+| [v0.6.71（373）](https://github.com/zy8270/engCamera/releases/tag/v0.6.71) | 2026-12-17 | [导航二维码](/wiki/fields#navigation-qr)优先使用自定义经纬度。同版本修复了扫码页坐标偏移和地址缓存导致的坐标差异。选「跟随地点」可恢复使用已选地点或拍摄位置。 |
 | [v0.6.70（372）](https://github.com/zy8270/engCamera/releases/tag/v0.6.70) | 2026-12-17 | 可以[手填水印经纬度](/wiki/fields#coordinates)，支持正负号、范围检查和实时预览。选「跟随地点」可恢复原值。导航二维码仍使用原目的地。 |
 | [v0.6.69（371）](https://github.com/zy8270/engCamera/releases/tag/v0.6.69) | 2026-12-17 | [相册](/wiki/gallery)支持工程筛选、大图、多选和分目录导出。新增[不遮挡水印](/wiki/position#below)和独立底色。[经纬度](/wiki/fields#coordinates)另起一行，可改格式。优化字段和滑杆，恢复编辑器工程组按钮，修复 16:9 取景裁剪。 |
 | [v0.6.68（365）](https://github.com/zy8270/engCamera/releases/tag/v0.6.68) | 2026-12-15 | [拼图模板设置](/wiki/collage#templates)可直接预览和放大。新增「排序与删除」和[保留拍照原图](/wiki/collage#originals)，相册图片不重复保存。 |

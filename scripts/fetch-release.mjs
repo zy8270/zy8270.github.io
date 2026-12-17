@@ -71,7 +71,10 @@ function toRelease(json, mirror) {
   if (!tag || !apk) return null
   const githubUrl = apk.browser_download_url
   // 只有 R2 报告过同一 tag 才用镜像地址，避免指向尚未上传的对象（404）
-  const mirrorUrl = mirror?.tag === tag ? `${R2_PUBLIC_BASE}/releases/${tag}/${mirror.apkName}` : ''
+  const sha256 = String(apk.digest || '').replace(/^sha256:/i, '')
+  const query = /^[a-f0-9]{64}$/i.test(sha256) ? '?sha256=' + sha256 : ''
+  const mirrorUrl = mirror?.tag === tag && mirror.apkName === apk.name
+    ? `${R2_PUBLIC_BASE}/releases/${tag}/${mirror.apkName}${query}` : ''
   return {
     version,
     tag,
@@ -79,7 +82,7 @@ function toRelease(json, mirror) {
     apkName: apk.name,
     sizeBytes: apk.size,
     size: humanSize(apk.size),
-    sha256: String(apk.digest || '').replace(/^sha256:/i, ''),
+    sha256,
     publishedAt: json.published_at || '',
     date: dateOf(json.published_at),
     downloadUrl: mirrorUrl || githubUrl,

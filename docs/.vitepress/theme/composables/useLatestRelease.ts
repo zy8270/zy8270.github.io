@@ -93,7 +93,7 @@ function versionCodeOf(name: string): number | null {
 function finalize(info: ReleaseInfo, mirrorTag: string): ReleaseInfo {
   const githubUrl = info.githubUrl || info.downloadUrl
   const mirrored = !!mirrorTag && mirrorTag === info.tag
-  const mirrorUrl = mirrored ? mirrorUrlFor(info.tag, info.apkName) : ''
+  const mirrorUrl = mirrored ? mirrorUrlFor(info.tag, info.apkName, info.sha256) : ''
   return {
     ...info,
     githubUrl,
@@ -144,8 +144,8 @@ function fromR2(json: any): { tag: string; info: ReleaseInfo | null } | null {
         sha256: String(json?.sha256 || ''),
         publishedAt,
         date: publishedAt.slice(0, 10),
-        downloadUrl: mirrorUrlFor(tag, apkName),
-        mirrorUrl: mirrorUrlFor(tag, apkName),
+        downloadUrl: mirrorUrlFor(tag, apkName, json?.sha256),
+        mirrorUrl: mirrorUrlFor(tag, apkName, json?.sha256),
         githubUrl: `https://github.com/${GITHUB_REPO}/releases/download/${tag}/${apkName}`,
         releaseUrl: String(json?.releaseUrl || `https://github.com/${GITHUB_REPO}/releases/tag/${tag}`),
         source: 'r2',
