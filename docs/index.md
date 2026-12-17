@@ -93,7 +93,7 @@ features:
   </figure>
 </div>
 
-[照片底栏和配色](/wiki/position#below) · [相册多选与导出](/wiki/gallery#export) · [经纬度格式](/wiki/fields#coordinates)
+[照片底栏和配色](/wiki/position#below) · [相册多选与导出](/wiki/gallery#export) · [自定义经纬度](/wiki/fields#coordinates)
 
 ## 一页巡检记录，两张现场原图
 

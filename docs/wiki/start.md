@@ -78,7 +78,7 @@
   <img src="/shots/location-dialog-plain.webp" alt="编辑地点面板中的拍摄位置、地址层级和经纬度格式" />
 </div>
 
-只需要显示地址时，也可以直接手填。要让同事扫码去现场，请用自动定位或搜索并选中地点，再打开「位置」下方的[导航二维码](/wiki/fields#navigation-qr)。
+可以直接手填地址。有准确的测点坐标时，打开「经纬度」，选「自定义」，再[分别填写纬度和经度](/wiki/fields#coordinates)。要让同事扫码去现场，请用自动定位或搜索并选中地点，再打开「位置」下方的[导航二维码](/wiki/fields#navigation-qr)。
 
 ### 第三件：按一次快门试拍
 
