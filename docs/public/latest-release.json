@@ -1,17 +1,17 @@
 {
-  "version": "0.6.70",
-  "tag": "v0.6.70",
-  "versionCode": 372,
-  "apkName": "engCamera-v0.6.70-372.apk",
+  "version": "0.6.71",
+  "tag": "v0.6.71",
+  "versionCode": 373,
+  "apkName": "engCamera-v0.6.71-373.apk",
   "sizeBytes": 30316618,
   "size": "约 28.9 MB",
-  "sha256": "87eeda0247e26c81c419004ac7644df0284f8b7b068ae48e6724c26daa052a50",
-  "publishedAt": "2026-12-17T07:49:05Z",
+  "sha256": "d86072b6c9f488fa7286a8a4198751bf1f2146e293e26d0f5fb94b64bfd8483d",
+  "publishedAt": "2026-12-17T08:42:16Z",
   "date": "2026-12-17",
-  "downloadUrl": "https://dl.mlmm.eu.org/releases/v0.6.70/engCamera-v0.6.70-372.apk",
-  "mirrorUrl": "https://dl.mlmm.eu.org/releases/v0.6.70/engCamera-v0.6.70-372.apk",
-  "githubUrl": "https://github.com/zy8270/engCamera/releases/download/v0.6.70/engCamera-v0.6.70-372.apk",
-  "releaseUrl": "https://github.com/zy8270/engCamera/releases/tag/v0.6.70",
+  "downloadUrl": "https://dl.mlmm.eu.org/releases/v0.6.71/engCamera-v0.6.71-373.apk",
+  "mirrorUrl": "https://dl.mlmm.eu.org/releases/v0.6.71/engCamera-v0.6.71-373.apk",
+  "githubUrl": "https://github.com/zy8270/engCamera/releases/download/v0.6.71/engCamera-v0.6.71-373.apk",
+  "releaseUrl": "https://github.com/zy8270/engCamera/releases/tag/v0.6.71",
   "source": "api",
-  "fetchedAt": "2026-12-17T07:49:55.055Z"
+  "fetchedAt": "2026-12-17T08:43:20.802Z"
 }
