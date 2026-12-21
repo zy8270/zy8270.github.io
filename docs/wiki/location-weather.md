@@ -11,7 +11,7 @@
 3. 阅读耗电提示，点「开启」→「确定并保存」。如果系统只允许大致位置，点「去授权」并允许精确位置。
 
 <div class="shot-wide">
-  <img src="/shots/continuous-location.webp" alt="编辑地点面板，持续定位在经纬度下方，标题栏的定位标替换了刷新按钮" loading="lazy" />
+  <img src="/shots/continuous-location.webp?v=374" alt="编辑地点面板，持续定位在经纬度下方，标题栏的定位标替换了刷新按钮" loading="lazy" />
 </div>
 
 自动取址时，面板里的「自动定位」会变为「持续定位」，刷新按钮换成缓慢闪烁的定位标。这个标志表示开关已开启。到达下一个测点后，请先核对坐标，地址文字可能因缓存稍晚更新。

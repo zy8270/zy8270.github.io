@@ -111,11 +111,11 @@
 
 <div class="shot-pair">
   <figure>
-    <img src="/shots/note-history.webp" alt="最近使用一共 50 条，横滑到最后的南门井房" loading="lazy" />
+    <img src="/shots/note-history.webp?v=374" alt="最近使用一共 50 条，横滑到最后的南门井房" loading="lazy" />
     <figcaption>横滑到最后一条记录</figcaption>
   </figure>
   <figure>
-    <img src="/shots/note-selected.webp" alt="选中南门井房后，顶部输入框显示两行完整备注" loading="lazy" />
+    <img src="/shots/note-selected.webp?v=374" alt="选中南门井房后，顶部输入框显示两行完整备注" loading="lazy" />
     <figcaption>选中后回到顶部，可以继续修改</figcaption>
   </figure>
 </div>
