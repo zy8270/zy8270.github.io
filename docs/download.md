@@ -6,7 +6,7 @@
 
 <DownloadButton />
 
-[相册与批量导出](/wiki/gallery) · [不遮挡水印](/wiki/position#below) · [自定义经纬度](/wiki/fields#coordinates) · [连拍拼图](/wiki/collage) · [近期更新](/wiki/update#history)
+[持续定位](/wiki/location-weather#continuous-location) · [备注历史](/wiki/fields#highlight) · [相册与批量导出](/wiki/gallery) · [不遮挡水印](/wiki/position#below) · [自定义经纬度](/wiki/fields#coordinates) · [连拍拼图](/wiki/collage) · [近期更新](/wiki/update#history)
 
 ::: tip 两个下载源，任选其一
 默认下载走 **Cloudflare 镜像**（国内访问更快更稳），按钮下方同时给出 **GitHub 备用链接**——两个链接是同一个安装包，SHA-256 完全一致。镜像同步通常在发版后几分钟内完成。

@@ -10,13 +10,15 @@
 | --- | --- | --- | --- |
 | `CAMERA` | 取景、拍照、录像 | **必需** | 无法拍照 |
 | `RECORD_AUDIO` | 录像录音 | 可选 | 录像无声 |
-| `ACCESS_FINE_LOCATION` | 自动填写较精确的地址、为自动导航码取点 | 可选 | 只给大致位置时自动导航终点可能有偏差 |
+| `ACCESS_FINE_LOCATION` | 自动填写地址、拍摄时持续定位、为自动导航码取点 | 可选 | 只给大致位置时自动导航终点可能有偏差 |
 | `ACCESS_COARSE_LOCATION` | 大致位置 | 可选 | 没有位置权限时不能自动获取拍摄坐标 |
 | `READ_MEDIA_IMAGES` / `READ_MEDIA_VIDEO` | Android 13 起分别读取照片和视频 | 可选 | 只显示系统允许访问的媒体 |
 | `READ_MEDIA_VISUAL_USER_SELECTED` | Android 14 起可只开放选定的媒体 | 可选 | 可在相册「管理权限」重新选择 |
 | `READ_EXTERNAL_STORAGE` | Android 12 及以下访问媒体 | 可选 | 其他应用保存的媒体可能不可见 |
 | `INTERNET` | 天气、地点搜索、在线地址反查、检查更新和下载猫头枪 | 可选（功能性） | 这些功能不可用，拍照不受影响 |
 | `REQUEST_INSTALL_PACKAGES` | 从相机发起猫头枪的系统安装确认 | 可选 | 可自行下载、安装猫头枪 |
+
+[持续定位](/wiki/location-weather#continuous-location)默认关闭，开启会增加耗电。高频请求只在前台拍摄界面生效，切到后台停止定位。开关随工程组保存。
 
 ## 导出和分享
 
