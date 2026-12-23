@@ -6,6 +6,8 @@
 
 <DownloadButton />
 
+<Donation />
+
 [持续定位](/wiki/location-weather#continuous-location) · [备注历史](/wiki/fields#highlight) · [相册与批量导出](/wiki/gallery) · [不遮挡水印](/wiki/position#below) · [自定义经纬度](/wiki/fields#coordinates) · [连拍拼图](/wiki/collage) · [近期更新](/wiki/update#history)
 
 ::: tip 两个下载源，任选其一
