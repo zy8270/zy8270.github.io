@@ -64,7 +64,6 @@
 | 设置项 | 应用私有 DataStore |
 | 地址/天气缓存 | 应用私有 DataStore |
 | 照片与录像 | `DCIM/Camera/`（或你选的 SAF 目录） |
-| 网页模板缩略图缓存 | 应用私有 `filesDir/webtpl_thumb/` |
 
 卸载应用会清空私有目录（DataStore、缓存），**不会**删除相册里的照片。
 

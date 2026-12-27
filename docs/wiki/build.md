@@ -100,7 +100,6 @@ app/src/main/java/com/engcamera/
 | `CameraEngine.kt` | CameraX 封装：预览/拍照/录像/变焦/对焦/多镜头 |
 | `WatermarkRenderer.kt` | 水印排版与绘制（预览与烧录共用） |
 | `WatermarkOverlay.kt` | 预览浮层 |
-| `WebTemplateRenderer.kt` | 网页模板离屏渲染（WebView 池） |
 | `VideoWatermarker.kt` | Media3 Transformer 逐帧烧录 |
 | `GlassFrameEffect.kt` | 录像液态玻璃 GLSL |
 | `LocationSource.kt` | 定位三级兜底 + 天气 |
@@ -108,7 +107,7 @@ app/src/main/java/com/engcamera/
 
 ## 修改模板
 
-原生模板定义在 `data/TemplatePresets.kt`，绘制在 `watermark/WatermarkRenderer.kt`（各 `renderXxx` 方法）。网页模板的 HTML 也在 `TemplatePresets.kt`。
+在 `data/TemplatePresets.kt` 定义模板，在 `watermark/WatermarkRenderer.kt` 中绘制。
 
 ## 添加界面文案
 
