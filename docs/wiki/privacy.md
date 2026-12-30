@@ -88,7 +88,7 @@ Android 系统的自动备份（`backup_rules.xml`）默认排除敏感数据。
 ## 应用本身
 
 - 源码：[github.com/zy8270/engCamera](https://github.com/zy8270/engCamera)
-- 许可证：MIT
+- 许可证：[MITNC-1.1](https://github.com/zy8270/engCamera/blob/main/LICENSE)
 - 你可以自行审计代码、自行编译
 
 ## 常见问题

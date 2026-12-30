@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: '工程水印相机',
   description:
-    'engCamera 工程水印相机支持 17 款水印模板、工程组切换和连拍拼图。保存前可预览整页，也能保留无水印的实拍原图。开源、无广告、无需登录。',
+    'engCamera 工程水印相机支持 17 款水印模板、工程组切换和连拍拼图。保存前可预览整页，也能保留无水印的实拍原图。源码公开、无广告、无需登录。',
   base: '/',
   head: [
     ['link', { rel: 'icon', href: '/icon.png' }],
@@ -15,7 +15,7 @@ export default defineConfig({
       'meta',
       {
         property: 'og:description',
-        content: '拍照录像前实时预览水印，成片直接烧录。开源工程水印相机，安卓 7.0+。',
+        content: '拍照录像前实时预览水印，成片直接烧录。源码公开的工程水印相机，安卓 7.0+。',
       },
     ],
     ['meta', { property: 'og:image', content: '/shots/home-plain.webp' }],
@@ -121,7 +121,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: 'MIT License · 无广告 · 无登录 · 无云同步',
+      message: 'MITNC-1.1 · 无广告 · 无登录 · 无云同步',
       copyright: 'Copyright © 2026 Rnzhy',
     },
 

@@ -62,4 +62,4 @@ docs/
 
 ## License
 
-文档内容随 engCamera 项目以 MIT 协议发布。
+文档内容随 engCamera 项目以 [MITNC-1.1](LICENSE) 协议发布。
